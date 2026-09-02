@@ -9,19 +9,13 @@ Cet exemple vous montre comment utiliser MP4MDL pour télécharger votre premiè
 ```python
 from mp4mdl import mp4mdl
 
-# 🔧 ⚠️ IMPORTANT : MODIFIEZ les valeurs ci-dessous avant d'exécuter !
-#    - download_path: Dossier temporaire (ex: r"F:\temp")
-#    - final_path: Chemin final complet (ex: r"F:\vidéos\mon_video.mp4")
-#    - url: URL d'un site supporté (voir [Sites Supportés](sitesuporter.md))
-#    - title: Nom optionnel pour le logger
-
+url = "https://video.sibnet.ru/shell.php?videoid=5463070"
 downloader = mp4mdl(
-    download_path=r"F:\temp",          # 🔧 CHANGEZ ce chemin
-    final_path=r"F:\final\test14.mp4", # 🔧 CHANGEZ ce chemin
-    url="https://video.sibnet.ru/shell.php?videoid=5463070",  # 🔧 CHANGEZ cette URL
-    title="test.mp4"                   # 🔧 CHANGEZ ce titre
+    download_path=r"F:\temp",
+    final_path=r"F:\final\test14.mp4",
+    url=url,
+    title="test.mp4"
 )
-
 status = downloader.download()
 print(f"Download status: {status}")
 ```
@@ -61,8 +55,6 @@ Un logger permet de :
 import logging
 from mp4mdl import mp4mdl
 
-# 🔧 ⚠️ IMPORTANT : MODIFIEZ les valeurs ci-dessous !
-
 # Configurer le logger
 logger = logging.getLogger("MonApplication")
 logger.setLevel(logging.DEBUG)
@@ -82,24 +74,18 @@ console_handler.setFormatter(formatter)
 # Ajouter le handler au logger
 logger.addHandler(console_handler)
 
-# 🔧 CHANGEZ :
-#    - download_path: Chemin temporaire
-#    - final_path: Chemin final
-#    - url: URL d'un site supporté
-#    - title: Nom du logger
-
+# Créer le downloader avec le logger personnalisé
 downloader = mp4mdl(
-    download_path=r"F:\temp",          # 🔧 CHANGEZ ce chemin
-    final_path=r"F:\final\test.mp4",   # 🔧 CHANGEZ ce chemin
-    url="https://video.sibnet.ru/shell.php?videoid=5463070",  # 🔧 CHANGEZ cette URL
+    download_path=r"F:\temp",
+    final_path=r"F:\final\test.mp4",
+    url="https://video.sibnet.ru/shell.php?videoid=5463070",
     logger=logger,
-    title="Synduality_S1_E1"           # 🔧 CHANGEZ ce titre
+    title="Synduality_S1_E1"
 )
 
 # Télécharger
 status = downloader.download()
 print(f"✓ Téléchargement réussi" if status else "✗ Échec du téléchargement")
-
 ```
 
 ### Output Attendu
@@ -145,11 +131,16 @@ downloader = mp4mdl(
 ```python
 from mp4mdl import mp4mdl
 
+# 🔧 ⚠️ IMPORTANT : MODIFIEZ les valeurs ci-dessous !
+#    - download_path: Dossier temporaire
+#    - final_path: Chemin final
+#    - url: URL d'un site supporté
+
 try:
     downloader = mp4mdl(
-        download_path=r"F:\temp",
-        final_path=r"F:\final\test.mp4",
-        url="https://video.sibnet.ru/shell.php?videoid=5463070"
+        download_path=r"F:\temp",          # 🔧 CHANGEZ ce chemin
+        final_path=r"F:\final\test.mp4",   # 🔧 CHANGEZ ce chemin
+        url="https://video.sibnet.ru/shell.php?videoid=5463070"  # 🔧 CHANGEZ cette URL
     )
     
     status = downloader.download()
@@ -172,7 +163,6 @@ except Exception as e:
 | "Tous les paramètres sont requis" | Paramètres manquants | Vérifier download_path, final_path, url |
 | "Le site X n'est pas supporté" | URL d'un site non supporté | Utiliser un site dans la liste supportée |
 | "403 Forbidden" | Restrictions d'accès | Vérifier la connexion, utiliser un proxy |
-| "Fichier source n'existe pas" | Échec de récupération | Vérifier internet, réessayer |
 
 ---
 
@@ -231,5 +221,5 @@ status = downloader.download()
 
 ---
 
-**Version:** 0.1.7 
+**Version:** 0.1.6  
 **Mainteneur:** Maddox
