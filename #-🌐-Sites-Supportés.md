@@ -95,7 +95,7 @@ url = "https://minochinos.com/watch/12345"
 ### Sendvid
 - **Format :** MP4 via meta tag
 - **Méthode :** Extraction via `og:video`
-- **Vitesse :** Rapide
+- **Vitesse :** len
 - **Requiert FFMPEG :** Non
 
 ### Uqload Family
@@ -107,7 +107,7 @@ url = "https://minochinos.com/watch/12345"
 ### Callistanise Family
 - **Format :** HLS (m3u8 obfusqué)
 - **Méthode :** Déobfuscation complète + Meilleure qualité
-- **Vitesse :** Optimisé
+- **Vitesse :** len
 - **Requiert FFMPEG :** Oui
 
 ---
@@ -131,34 +131,5 @@ url = "https://minochinos.com/watch/12345"
 
 ---
 
-## 🌍 Sites Officiels
-
-### Sibnet
-- 🌐 [https://video.sibnet.ru](https://video.sibnet.ru)
-
-### Vidmoly
-- 🌐 [https://vidmoly.to](https://vidmoly.to)
-- 🌐 [https://vidmoly.biz](https://vidmoly.biz)
-- 🌐 [https://vidmoly.org](https://vidmoly.org)
-- 🌐 [https://vidmoly.me](https://vidmoly.me)
-- 🌐 [https://ansembed.net](https://ansembed.net)
-
-### Oneupload
-- 🌐 [https://oneupload.to](https://oneupload.to)
-
-### Sendvid
-- 🌐 [https://sendvid.com](https://sendvid.com)
-
-### Uqload
-- 🌐 [https://uqload.com](https://uqload.com)
-- 🌐 [https://uqload.vc](https://uqload.vc)
-- 🌐 [https://uqload.is](https://uqload.is)
-
-### Callistanise
-- 🌐 [https://callistanise.com](https://callistanise.com)
-- 🌐 [https://minochinos.com](https://minochinos.com)
-
----
-
-**Version:** 0.1.6  
+**Version:** 0.1.7 
 **Mainteneur:** Maddox
