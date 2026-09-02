@@ -1,5 +1,3 @@
-# MP4MDL Wiki - Guide d'Utilisation
-
 Bienvenue sur le wiki de MP4MDL ! Cette page vous guide pour télécharger des vidéos depuis différents sites de streaming.
 
 ---
