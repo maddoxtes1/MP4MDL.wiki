@@ -143,16 +143,21 @@ ffmpeg -version
 ```python
 from mp4mdl import mp4mdl
 
-# Test simple
+# 🔧 ⚠️ IMPORTANT : MODIFIEZ les valeurs ci-dessous avant d'exécuter !
+#    - download_path: Dossier temporaire (ex: r"F:\temp")
+#    - final_path: Chemin final complet (ex: r"F:\vidéos\mon_video.mp4")
+#    - url: URL d'un site supporté (voir [Sites Supportés](sitesuporter.md))
+#    - title: Nom optionnel pour le logger
+
 downloader = mp4mdl(
-    download_path=r"F:\temp",
-    final_path=r"F:\final\test.mp4",
-    url="https://video.sibnet.ru/shell.php?videoid=12345", <-- changer url par une suporter 
-    title="test"
+    download_path=r"F:\temp",          # 🔧 CHANGEZ ce chemin
+    final_path=r"F:\final\test14.mp4", # 🔧 CHANGEZ ce chemin
+    url="https://video.sibnet.ru/shell.php?videoid=5463070",  # 🔧 CHANGEZ cette URL
+    title="test.mp4"                   # 🔧 CHANGEZ ce titre
 )
 
 status = downloader.download()
-print(f"Status: {status}")
+print(f"Download status: {status}")
 ```
 
 ---
