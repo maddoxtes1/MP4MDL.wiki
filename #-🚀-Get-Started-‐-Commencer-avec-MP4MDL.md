@@ -4,18 +4,11 @@ Bienvenue ! Ce guide vous expliquera comment installer et configurer MP4MDL rapi
 
 ## 📦 Installation de MP4MDL
 
-### Méthode 1: pip (Recommandée)
+### Méthode pip:
 
 ```bash
 pip install mp4mdl
 ```
-
-### Méthode 2: Installation manuelle
-
-```bash
-pip install -e .
-```
-
 ### Vérifier l'installation
 
 ```bash
@@ -154,7 +147,7 @@ from mp4mdl import mp4mdl
 downloader = mp4mdl(
     download_path=r"F:\temp",
     final_path=r"F:\final\test.mp4",
-    url="https://video.sibnet.ru/shell.php?videoid=12345",
+    url="https://video.sibnet.ru/shell.php?videoid=12345", <-- changer url par une suporter 
     title="test"
 )
 
@@ -199,5 +192,3 @@ Maintenant que tout est installé :
 3. Essayez **[Exemple Téléchargement avec Plusieurs URL](exemple%20telechargement%20avec%20plusieur%20url.md)** pour des fonctionnalités avancées
 
 ---
-
-**Besoin d'aide ?** Contactez : maddoxtes@gmail.com
