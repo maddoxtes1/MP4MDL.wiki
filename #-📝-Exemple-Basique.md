@@ -9,13 +9,19 @@ Cet exemple vous montre comment utiliser MP4MDL pour télécharger votre premiè
 ```python
 from mp4mdl import mp4mdl
 
-url = "https://video.sibnet.ru/shell.php?videoid=5463070"
+# 🔧 ⚠️ IMPORTANT : MODIFIEZ les valeurs ci-dessous avant d'exécuter !
+#    - download_path: Dossier temporaire (ex: r"F:\temp")
+#    - final_path: Chemin final complet (ex: r"F:\vidéos\mon_video.mp4")
+#    - url: URL d'un site supporté (voir [Sites Supportés](sitesuporter.md))
+#    - title: Nom optionnel pour le logger
+
 downloader = mp4mdl(
-    download_path=r"F:\temp",
-    final_path=r"F:\final\test14.mp4",
-    url=url,
-    title="test.mp4"
+    download_path=r"F:\temp",          # 🔧 CHANGEZ ce chemin
+    final_path=r"F:\final\test14.mp4", # 🔧 CHANGEZ ce chemin
+    url="https://video.sibnet.ru/shell.php?videoid=5463070",  # 🔧 CHANGEZ cette URL
+    title="test.mp4"                   # 🔧 CHANGEZ ce titre
 )
+
 status = downloader.download()
 print(f"Download status: {status}")
 ```
@@ -55,6 +61,8 @@ Un logger permet de :
 import logging
 from mp4mdl import mp4mdl
 
+# 🔧 ⚠️ IMPORTANT : MODIFIEZ les valeurs ci-dessous !
+
 # Configurer le logger
 logger = logging.getLogger("MonApplication")
 logger.setLevel(logging.DEBUG)
@@ -74,18 +82,24 @@ console_handler.setFormatter(formatter)
 # Ajouter le handler au logger
 logger.addHandler(console_handler)
 
-# Créer le downloader avec le logger personnalisé
+# 🔧 CHANGEZ :
+#    - download_path: Chemin temporaire
+#    - final_path: Chemin final
+#    - url: URL d'un site supporté
+#    - title: Nom du logger
+
 downloader = mp4mdl(
-    download_path=r"F:\temp",
-    final_path=r"F:\final\test.mp4",
-    url="https://video.sibnet.ru/shell.php?videoid=5463070",
+    download_path=r"F:\temp",          # 🔧 CHANGEZ ce chemin
+    final_path=r"F:\final\test.mp4",   # 🔧 CHANGEZ ce chemin
+    url="https://video.sibnet.ru/shell.php?videoid=5463070",  # 🔧 CHANGEZ cette URL
     logger=logger,
-    title="Synduality_S1_E1"
+    title="Synduality_S1_E1"           # 🔧 CHANGEZ ce titre
 )
 
 # Télécharger
 status = downloader.download()
 print(f"✓ Téléchargement réussi" if status else "✗ Échec du téléchargement")
+
 ```
 
 ### Output Attendu
